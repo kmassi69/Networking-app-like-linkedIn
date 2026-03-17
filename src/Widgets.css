@@ -1,0 +1,47 @@
+.widgets{
+    flex: 0.2;
+    position: sticky;
+    top: 80px;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid lightgray;
+    height: fit-content;
+    padding-bottom: 10px;
+}
+.widgets_head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+.widgets_head > h2{
+ font-size: 16px;
+ font-weight:400;
+}
+.newArticle{
+    display: flex;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.newArticle:hover{
+    background-color: whitesmoke;
+}
+.newArticle_left{
+    color: #0177b7;
+    margin-right: 5px;
+}
+.newArticle_left > .MuiSvgIcon-root {
+    font-size: 15px;
+}
+.newArticle_right{
+    flex: 1;
+}
+.newArticle_right >h4{
+    font-size: 14px;
+}
+.newArticle_right >p{
+    color: gray;
+    font-size: 12px;
+}
+
